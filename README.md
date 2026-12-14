@@ -16,7 +16,7 @@ UniMind is an offline-capable, deterministic, citation-backed Retrieval-Augmente
 ---
 ## RAG Pipeline Architecture
 
-![RAG Pipeline Architecture](/rag_architecture.png)
+![RAG Pipeline Architecture](mermaid-diagram.png)
 
 ---
 

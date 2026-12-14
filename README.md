@@ -14,31 +14,9 @@ UniMind is an offline-capable, deterministic, citation-backed Retrieval-Augmente
 - **Live Remote Demonstration:** Built-in Cloudflare Tunnel support for zero-cost, instant HTTPS sharing.
 
 ---
+## RAG Pipeline Architecture
 
-## 🏗️ Architecture
-
-```text
-User Query / Document Ingestion
-          │
-          ▼
- [ Streamlit UI Portal ]
-   │                │
-   ▼ (Upload)       ▼ (Query)
- [ Ingestion & ]    [ Sentence-Transformers ]
- [ Sliding Chunk]        (all-MiniLM-L6-v2)
-   │                        │
-   ▼                        ▼
- [ FAISS IndexIDMap2 ] ◄──► [ SQLite (documents.db) ]
-   │ (Top-k Chunks + Scores)
-   ▼
- [ Grounded Prompting Engine ]
-   │
-   ▼
- [ Ollama (qwen2.5-coder:7b) ]
-   │ (Streaming Tokens)
-   ▼
- [ Verified Answer + Telemetry + Badges ]
-```
+![RAG Pipeline Architecture](/rag_architecture.png)
 
 ---
 
